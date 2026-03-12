@@ -1,0 +1,22 @@
+Projeto Perfil Dev
+Sobre mim:
+
+Meu nome é Arthur Santos e estou iniciando minha jornada na área de desenvolvimento de software. Atualmente estou estudando programação e aprendendo a utilizar ferramentas importantes para desenvolvimento de códigos.
+
+Tenho interesse em tecnologia, desenvolvimento de aplicações e em evoluir constantemente minhas habilidades como programador.
+
+Tecnologias em aprendizado
+
+HTML
+
+CSS
+
+JavaScript
+
+Git e GitHub
+
+Python
+
+Objetivo profissional
+
+Meu objetivo é me tornar um desenvolvedor cada vez mais qualificado, adquirindo experiência em projetos e aprendendo novas tecnologias para construir soluções eficientes e inovadoras.
